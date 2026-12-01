@@ -1,0 +1,3 @@
+rule,rows_removed,pct_of_original
+Trip under 60 seconds,49726,0.243
+Trip over 24 hours,2638,0.013
