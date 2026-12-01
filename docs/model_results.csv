@@ -1,0 +1,4 @@
+model,MAE,RMSE,MAPE_%
+Naive (same weekday last week),3919,5343,44.3
+Linear regression,2682,3522,27.1
+Gradient boosting,3258,4309,27.6
